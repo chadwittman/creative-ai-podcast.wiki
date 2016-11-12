@@ -8,6 +8,6 @@ Interested in contributing? Tweet me [@ChadWittman](https://twitter.com/chadwitt
 
 ### Resources
 
-<https://github.com/terryum/awesome-deep-learning-papers>
-<http://neuralnetworksanddeeplearning.com/>
-<https://github.com/ZuzooVn/machine-learning-for-software-engineers>
+* <https://github.com/terryum/awesome-deep-learning-papers>
+* <http://neuralnetworksanddeeplearning.com/>
+* <https://github.com/ZuzooVn/machine-learning-for-software-engineers>
