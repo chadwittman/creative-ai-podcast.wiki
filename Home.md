@@ -3,7 +3,7 @@ It's a podcast that's like grabbing coffee with AI researchers. The intended aud
 
 The preliminary focus will be on the [Creative AI](http://www.creativeai.net/) space. 
 
-## Contact
+### Contact
 Interested in contributing? Tweet me [@ChadWittman](https://twitter.com/chadwittman) or make a pull request. 
 
 ### Resources
