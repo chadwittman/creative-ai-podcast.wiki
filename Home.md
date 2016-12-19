@@ -1,9 +1,9 @@
 ### Episode Format
-1. Introduce the research
-1. What triggered this research?
-1. What are the potential applications of the research?
-1. How can someone listening be helpful?
-1. 30 second soapbox for guest
+1. What triggered your research?
+1. What is the research in your own words?
+1. What was the most challenging part?
+1. What are potential applications?
+1. What are you excited about next?
 
 Target 20~30 min conversation.
 
