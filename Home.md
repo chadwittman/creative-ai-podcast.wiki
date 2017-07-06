@@ -1,6 +1,6 @@
 ### Episode Format
-1. What triggered your research?
 1. What is the research in your own words?
+1. What triggered your research?
 1. What was the most challenging part?
 1. What are potential applications?
 1. What are you excited about next?
